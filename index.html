@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="KCR Validations offers premium validation & calibration services with 8+ years of excellence. Specializing in Temp Mapping, Airflow Patterns, Particle Counting, ACPH, HEPA Filter Integrity, and Instrument Rentals in Bangalore & Pan India.">
+    <title>KCR Validations | Cleanroom Validation & Calibration Services India</title>
+    
+    <!-- Theme Switcher Initialization -->
+    <script>
+        (function() {
+            const storedTheme = localStorage.getItem('theme') || 'system';
+            let activeTheme = storedTheme;
+            if (storedTheme === 'system') {
+                activeTheme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+            }
+            document.documentElement.setAttribute('data-theme', activeTheme);
+        })();
+    </script>
+
+    <!-- Google Fonts: Outfit & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+
+    <!-- Navigation Header -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo" id="nav-logo-link">
+                <span class="logo-text">KCR</span>
+                <span class="logo-highlight">VALIDATIONS</span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link" id="link-home">Home</a>
+                <a href="#about" class="nav-link" id="link-about">About Us</a>
+                <a href="#services" class="nav-link" id="link-services">Services</a>
+                <a href="#rentals" class="nav-link" id="link-rentals">Rentals & Supply</a>
+                <a href="#contact" class="nav-link" id="link-contact">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="https://wa.me/919964183456?text=Hi%20KCR%20Validations,%20I%20would%20like%20to%20inquire%20about%20your%20validation%20services." 
+                   target="_blank" 
+                   rel="noopener noreferrer" 
+                   class="btn btn-whatsapp header-whatsapp-btn" 
+                   id="btn-nav-whatsapp">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                        <path d="M12.012 2c-5.506 0-9.989 4.478-9.99 9.984a9.96 9.96 0 0 0 1.333 4.966L2 22l5.222-1.37a9.923 9.923 0 0 0 4.782 1.22h.008c5.502 0 9.985-4.479 9.986-9.986.002-2.67-1.035-5.18-2.922-7.071C17.186 3.03 14.68 2.001 12.012 2zm5.72 14.12c-.244.688-1.22 1.282-1.68 1.332-.46.05-.917.078-3.036-.755-2.697-1.062-4.417-3.774-4.552-3.954-.135-.18-1.102-1.458-1.102-2.781 0-1.323.692-1.97.94-2.232.25-.262.544-.328.725-.328.18 0 .36.002.518.01.166.007.387-.063.607.464.225.539.768 1.867.835 2 .067.133.112.288.022.467-.09.18-.135.289-.27.447-.135.158-.284.354-.406.476-.135.135-.278.283-.12.553.158.27.7 1.14 1.5 1.85.99.88 1.826 1.152 2.083 1.282.257.13.407.11.557-.06.15-.17.647-.75.82-.998.17-.25.346-.21.583-.123.237.087 1.5.707 1.76.837.26.13.433.195.498.307.065.112.065.65-.179 1.338z"/>
+                    </svg>
+                    <span>WhatsApp Us</span>
+                </a>
+                <button class="hamburger-menu" id="hamburger-menu" aria-label="Toggle Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="home">
+        <div class="hero-bg-glow"></div>
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <span class="badge" id="hero-badge">8+ Years of Service Excellence</span>
+                <h1 class="hero-title">
+                    Precision Validation & <span class="text-gradient">Calibration</span> Services
+                </h1>
+                <p class="hero-description">
+                    At <strong>KCR VALIDATIONS</strong>, we deliver certified cleanroom and facility validation solutions. Ensuring regulatory compliance, peak efficiency, and absolute safety for pharma, biotech, and research facilities across Bangalore and Pan India.
+                </p>
+                <div class="hero-ctas">
+                    <a href="#contact" class="btn btn-primary" id="btn-hero-inquire">Get Free Quote</a>
+                    <a href="https://wa.me/919964183456?text=Hi%20KCR%20Validations,%20I%20have%20an%20inquiry%20regarding%20validation%20services." 
+                       target="_blank" 
+                       rel="noopener noreferrer" 
+                       class="btn btn-outline" 
+                       id="btn-hero-whatsapp">
+                        <span>Let's Chat</span>
+                    </a>
+                </div>
+                <div class="hero-trust">
+                    <div class="trust-item">
+                        <span class="trust-num">8+</span>
+                        <span class="trust-lbl">Years Experience</span>
+                    </div>
+                    <div class="trust-divider"></div>
+                    <div class="trust-item">
+                        <span class="trust-num">Pan-India</span>
+                        <span class="trust-lbl">Service Coverage</span>
+                    </div>
+                    <div class="trust-divider"></div>
+                    <div class="trust-item">
+                        <span class="trust-num">100%</span>
+                        <span class="trust-lbl">FDA Compliant</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-visual">
+                <div class="image-wrapper hover-tilt" id="hero-image-container">
+                    <img src="assets/hero_cleanroom.png" alt="Cleanroom Validation Laboratory Background" class="hero-image" id="hero-img">
+                    <div class="floating-badge badge-top">
+                        <div class="floating-badge-icon">✓</div>
+                        <div>
+                            <h4>WHO-GMP</h4>
+                            <p>Certified Audits</p>
+                        </div>
+                    </div>
+                    <div class="floating-badge badge-bottom">
+                        <div class="floating-badge-icon">❖</div>
+                        <div>
+                            <h4>HEPA Filters</h4>
+                            <p>Integrity Testing</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Stats Banner -->
+    <section class="stats-bar" id="stats-bar">
+        <div class="container stats-container">
+            <div class="stat-card" id="stat-years">
+                <h3 class="stat-value" data-target="8">8+</h3>
+                <p class="stat-label">Years of Industry Service</p>
+            </div>
+            <div class="stat-card" id="stat-projects">
+                <h3 class="stat-value" data-target="150">150+</h3>
+                <p class="stat-label">Projects Completed</p>
+            </div>
+            <div class="stat-card" id="stat-clients">
+                <h3 class="stat-value" data-target="50">50+</h3>
+                <p class="stat-label">Happy Clients</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="badge">Our Expertise</span>
+                <h2 class="section-title">Comprehensive Validation Services</h2>
+                <p class="section-subtitle">We deploy state-of-the-art calibrated instruments to validate, calibrate, and install critical cleanroom infrastructure.</p>
+            </div>
+
+            <div class="services-grid">
+                <!-- Service 1: Temp Mapping -->
+                <div class="service-card hover-glow" id="service-temp-mapping">
+                    <div class="service-image-wrapper">
+                        <img src="assets/service_temp_mapping.png" alt="Temperature & Humidity Mapping" class="service-image" loading="lazy">
+                    </div>
+                    <div class="service-content">
+                        <div class="service-icon-box">
+                            <svg viewBox="0 0 24 24" width="32" height="32" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"/>
+                                <line x1="11.5" y1="9" x2="11.5" y2="13" stroke-width="2.5"/>
+                                <circle cx="11.5" cy="18" r="1.5" fill="currentColor"/>
+                            </svg>
+                        </div>
+                        <h3>Temperature & Humidity Mapping</h3>
+                        <p>Accurate spatial temperature distribution profiling for warehouses, cold rooms, autoclaves, and incubators ensuring strict thermal safety bounds.</p>
+                    </div>
+                </div>
+
+                <!-- Service 2: Airflow Pattern -->
+                <div class="service-card hover-glow" id="service-airflow-pattern">
+                    <div class="service-image-wrapper">
+                        <img src="assets/service_airflow_pattern.png" alt="Airflow Pattern Test" class="service-image" loading="lazy">
+                    </div>
+                    <div class="service-content">
+                        <div class="service-icon-box">
+                            <svg viewBox="0 0 24 24" width="32" height="32" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M2 12h17a3 3 0 0 0 3-3V8"/>
+                                <path d="M3 16h12a3 3 0 0 0 3-3V11"/>
+                                <path d="M4 8h6a3 3 0 0 0 3-3V3"/>
+                            </svg>
+                        </div>
+                        <h3>Airflow Pattern Test</h3>
+                        <p>Visualization of cleanroom air currents using clean fog. We map laminar flow directions and turbulent pockets to guarantee effective contamination isolation.</p>
+                    </div>
+                </div>
+
+                <!-- Service 3: Particle Count & ACPH -->
+                <div class="service-card hover-glow" id="service-particle-count">
+                    <div class="service-image-wrapper">
+                        <img src="assets/service_particle_count.png" alt="Particle Counting & ACPH" class="service-image" loading="lazy">
+                    </div>
+                    <div class="service-content">
+                        <div class="service-icon-box">
+                            <svg viewBox="0 0 24 24" width="32" height="32" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="10"/>
+                                <circle cx="9" cy="9" r="1" fill="currentColor"/>
+                                <circle cx="15" cy="9" r="1" fill="currentColor"/>
+                                <circle cx="12" cy="15" r="1.5" fill="currentColor"/>
+                                <circle cx="9" cy="14" r="0.8" fill="currentColor"/>
+                                <circle cx="15" cy="13" r="0.8" fill="currentColor"/>
+                            </svg>
+                        </div>
+                        <h3>Particle Counting & ACPH</h3>
+                        <p>Measurement of airborne particulate concentrations to classify cleanroom ISO standards, combined with precise Air Changes Per Hour (ACPH) calculations.</p>
+                    </div>
+                </div>
+
+                <!-- Service 4: Recovery Test -->
+                <div class="service-card hover-glow" id="service-recovery-test">
+                    <div class="service-image-wrapper">
+                        <img src="assets/service_recovery_test.png" alt="Cleanroom Recovery Test" class="service-image" loading="lazy">
+                    </div>
+                    <div class="service-content">
+                        <div class="service-icon-box">
+                            <svg viewBox="0 0 24 24" width="32" height="32" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="10"/>
+                                <polyline points="12 6 12 12 16 14"/>
+                                <path d="M12 2a10 10 0 1 0 9 6"/>
+                            </svg>
+                        </div>
+                        <h3>Cleanroom Recovery Test</h3>
+                        <p>Establishing the recovery time required for the cleanroom to return to its designated cleanliness class after a controlled contamination event.</p>
+                    </div>
+                </div>
+
+                <!-- Service 5: Pressure & Water Balancing -->
+                <div class="service-card hover-glow" id="service-balancing">
+                    <div class="service-image-wrapper">
+                        <img src="assets/service_balancing.png" alt="Pressure & Water Balancing" class="service-image" loading="lazy">
+                    </div>
+                    <div class="service-content">
+                        <div class="service-icon-box">
+                            <svg viewBox="0 0 24 24" width="32" height="32" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="12" y1="5" x2="12" y2="19"/>
+                                <line x1="5" y1="12" x2="19" y2="12"/>
+                                <circle cx="12" cy="12" r="3"/>
+                                <path d="M20.5 7.5A9 9 0 0 0 12 3a9 9 0 0 0-8.5 4.5"/>
+                                <path d="M3.5 16.5A9 9 0 0 0 12 21a9 9 0 0 0 8.5-4.5"/>
+                            </svg>
+                        </div>
+                        <h3>Pressure & Water Balancing</h3>
+                        <p>Optimizing pressure cascades to prevent cross-contamination between rooms, along with hydronic water balancing of HVAC chiller loops.</p>
+                    </div>
+                </div>
+
+                <!-- Service 6: Filter Integrity -->
+                <div class="service-card hover-glow" id="service-filter-integrity">
+                    <div class="service-image-wrapper">
+                        <img src="assets/service_filter_integrity.png" alt="HEPA Filter Integrity Test" class="service-image" loading="lazy">
+                    </div>
+                    <div class="service-content">
+                        <div class="service-icon-box">
+                            <svg viewBox="0 0 24 24" width="32" height="32" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+                                <line x1="9" y1="3" x2="9" y2="21"/>
+                                <line x1="15" y1="3" x2="15" y2="21"/>
+                                <line x1="3" y1="9" x2="21" y2="9"/>
+                                <line x1="3" y1="15" x2="21" y2="15"/>
+                            </svg>
+                        </div>
+                        <h3>HEPA Filter Integrity Test</h3>
+                        <p>Leak testing of HEPA filters utilizing Aerosol Photometer (DOP/PAO test method) to verify filter media, frames, and gaskets are 100% sealed.</p>
+                    </div>
+                </div>
+
+                <!-- Service 7: HVAC & Cleanroom Installations -->
+                <div class="service-card hover-glow" id="service-installations">
+                    <div class="service-image-wrapper">
+                        <img src="assets/service_installations.png" alt="Critical Installations" class="service-image" loading="lazy">
+                    </div>
+                    <div class="service-content">
+                        <div class="service-icon-box">
+                            <svg viewBox="0 0 24 24" width="32" height="32" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+                            </svg>
+                        </div>
+                        <h3>Critical Installations</h3>
+                        <p>Expert installations of HEPA filter terminal units, differential pressure gauges (Magnehelic), fan filter units, and customized cleanroom accessories.</p>
+                    </div>
+                </div>
+
+                <!-- Service 8: General Technical Supply -->
+                <div class="service-card hover-glow" id="service-technical-supply">
+                    <div class="service-image-wrapper">
+                        <img src="assets/service_technical_supply.png" alt="Industrial & Cleanroom Supply" class="service-image" loading="lazy">
+                    </div>
+                    <div class="service-content">
+                        <div class="service-icon-box">
+                            <svg viewBox="0 0 24 24" width="32" height="32" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+                                <polyline points="3.27 6.96 12 12.01 20.73 6.96"/>
+                                <line x1="12" y1="22.08" x2="12" y2="12"/>
+                            </svg>
+                        </div>
+                        <h3>Industrial & Cleanroom Supply</h3>
+                        <p>We supply any critical cleanroom spares, scientific instruments, safety apparatus, gaskets, pressure tubing, and chemical indicators on demand.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rentals and Instrument Supply Section -->
+    <section class="rentals-section" id="rentals">
+        <div class="container rentals-container">
+            <div class="rentals-visual">
+                <div class="rentals-glow"></div>
+                <div class="rentals-card">
+                    <div class="instrument-illustration">
+                        <svg class="calibration-svg" viewBox="0 0 100 100" width="120" height="120">
+                            <!-- Outer Dial -->
+                            <circle cx="50" cy="50" r="40" fill="none" stroke="url(#pinkGrad)" stroke-width="6" />
+                            <!-- Tickmarks -->
+                            <line x1="50" y1="10" x2="50" y2="16" stroke="#ff2b8f" stroke-width="2" />
+                            <line x1="50" y1="90" x2="50" y2="84" stroke="#ff2b8f" stroke-width="2" />
+                            <line x1="10" y1="50" x2="16" y2="50" stroke="#ff2b8f" stroke-width="2" />
+                            <line x1="90" y1="50" x2="84" y2="50" stroke="#ff2b8f" stroke-width="2" />
+                            <!-- Needle (Animated) -->
+                            <line class="needle-anim" x1="50" y1="50" x2="70" y2="30" stroke="var(--needle-color)" stroke-width="4" stroke-linecap="round" />
+                            <circle cx="50" cy="50" r="6" fill="#ff2b8f" />
+                            <!-- Gradients definitions -->
+                            <defs>
+                                <linearGradient id="pinkGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#ff2b8f" />
+                                    <stop offset="100%" stop-color="var(--needle-color)" />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h3>Calibrated & Ready to Deploy</h3>
+                    <p class="rentals-text">
+                        All our rental instruments come with valid, NABL-traceable calibration certificates. Reduce project overheads by renting high-end dataloggers, photometers, and counters.
+                    </p>
+                    <div class="rentals-bullets">
+                        <div class="bullet-item">✓ Temperature / Humidity Dataloggers</div>
+                        <div class="bullet-item">✓ Aerosol Photometers & Generators</div>
+                        <div class="bullet-item">✓ Airborne Particle Counters</div>
+                        <div class="bullet-item">✓ Anemometers & Manometers</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="rentals-content">
+                <span class="badge">Rental Services & Supply</span>
+                <h2 class="section-title">High-Precision Instrument Rentals</h2>
+                <p class="rentals-subtitle">
+                    Why invest in expensive validation equipment when you can rent? We provide short-term and long-term rental options for certified instruments. Additionally, we can source and supply any validation and laboratory item you need.
+                </p>
+                <p class="rentals-lead-time">
+                    We maintain standby stocks of calibration equipment to ensure rapid dispatch across Bangalore and other major Indian pharma clusters.
+                </p>
+                <div class="rentals-action-box">
+                    <a href="#contact" class="btn btn-primary" id="btn-rental-quote">Request Instrument Rental</a>
+                    <a href="mailto:kcrvalidations@gmail.com?subject=Instrument%20Rental%20Inquiry" class="btn btn-outline" id="btn-rental-mail">
+                        Email Inquiry
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section (featuring Chiranjeevi Reddy) -->
+    <section class="about-section" id="about">
+        <div class="about-bg-glow"></div>
+        <div class="container about-grid">
+            <div class="about-content">
+                <span class="badge">About KCR Validations</span>
+                <h2 class="section-title">8+ Years of Unmatched Validation Expertise</h2>
+                <p>
+                    Established in Bangalore, **KCR VALIDATIONS** has grown into a trusted partner for industries requiring highly sterile and controlled environments. Under the leadership of our expert validation engineer **K Chiranjeevi Reddy**, we have successfully serviced hundreds of cleanrooms, warehouses, and laboratory complexes.
+                </p>
+                <p>
+                    We strictly follow international guidelines including **ISO 14644**, **WHO-GMP**, **EU-GMP**, and **USFDA** parameters. Our engineering team uses only state-of-the-art, periodically calibrated tools, providing clients with robust documentation packages that confidently clear external regulatory audits.
+                </p>
+                <div class="about-features">
+                    <div class="about-feature-card">
+                        <div class="feature-title">Pan-India Support</div>
+                        <p>Headquartered in Bangalore, serving clients globally and across all industrial nodes of India.</p>
+                    </div>
+                    <div class="about-feature-card">
+                        <div class="feature-title">Audit-Ready Documentation</div>
+                        <p>Fully compliant protocols, raw reports, and calibration certificates provided post-service.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="about-leadership">
+                <div class="leadership-card hover-tilt">
+                    <div class="avatar-box">
+                        <!-- Technical Icon Avatar -->
+                        <svg viewBox="0 0 24 24" width="60" height="60" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                            <circle cx="12" cy="7" r="4"/>
+                        </svg>
+                    </div>
+                    <div class="leader-info">
+                        <h3>K Chiranjeevi Reddy</h3>
+                        <p class="leader-designation">Founder & Lead Validation Engineer</p>
+                        <div class="leader-quote">
+                            "Compliance is not a milestone, it's a constant habit. We ensure your environments are safe, compliant, and performing optimally, day in and day out."
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Geographic Presence Section -->
+    <section class="contact-section" id="contact">
+        <div class="container contact-grid">
+            <div class="contact-info-panel">
+                <span class="badge">Get in Touch</span>
+                <h2 class="section-title">Let's Discuss Your Validation Needs</h2>
+                <p class="contact-subtitle">
+                    Have an upcoming audit or need routine cleanroom validation? Reach out to us for quick turnaround quotes and scheduled visits.
+                </p>
+
+                <div class="contact-details">
+                    <div class="contact-detail-item" id="info-location">
+                        <a href="https://www.google.com/maps/search/?api=1&query=Mega%27s+Ashraya%2C+WG6R%2B9PR%2C+Arehalli%2C+Kodipur%2C+Bengaluru%2C+Karnataka+560061" 
+                           target="_blank" 
+                           rel="noopener noreferrer" 
+                           class="contact-link" 
+                           id="contact-location-link">
+                            <div class="contact-icon">
+                                <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                    <circle cx="12" cy="10" r="3"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Office Location</h4>
+                                <p class="text-pink font-semibold">Mega’s Ashraya, WG6R+9PR, Arehalli,<br>Kodipur, Bengaluru, Karnataka 560061</p>
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="contact-detail-item" id="info-email">
+                        <a href="mailto:kcrvalidations@gmail.com?subject=Validation%20Service%20Request" class="contact-link" id="contact-mail-link">
+                            <div class="contact-icon">
+                                <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none">
+                                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                    <polyline points="22,6 12,13 2,6"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Email Us Directly</h4>
+                                <p class="text-pink font-semibold">kcrvalidations@gmail.com</p>
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="contact-detail-item" id="info-whatsapp">
+                        <a href="https://wa.me/919964183456?text=Hi%20KCR%20Validations,%20I%20would%20like%20to%20discuss%20a%20project." 
+                           target="_blank" 
+                           rel="noopener noreferrer" 
+                           class="contact-link" 
+                           id="contact-whatsapp-link">
+                            <div class="contact-icon">
+                                <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+                                    <path d="M12.012 2c-5.506 0-9.989 4.478-9.99 9.984a9.96 9.96 0 0 0 1.333 4.966L2 22l5.222-1.37a9.923 9.923 0 0 0 4.782 1.22h.008c5.502 0 9.985-4.479 9.986-9.986.002-2.67-1.035-5.18-2.922-7.071C17.186 3.03 14.68 2.001 12.012 2zm5.72 14.12c-.244.688-1.22 1.282-1.68 1.332-.46.05-.917.078-3.036-.755-2.697-1.062-4.417-3.774-4.552-3.954-.135-.18-1.102-1.458-1.102-2.781 0-1.323.692-1.97.94-2.232.25-.262.544-.328.725-.328.18 0 .36.002.518.01.166.007.387-.063.607.464.225.539.768 1.867.835 2 .067.133.112.288.022.467-.09.18-.135.289-.27.447-.135.158-.284.354-.406.476-.135.135-.278.283-.12.553.158.27.7 1.14 1.5 1.85.99.88 1.826 1.152 2.083 1.282.257.13.407.11.557-.06.15-.17.647-.75.82-.998.17-.25.346-.21.583-.123.237.087 1.5.707 1.76.837.26.13.433.195.498.307.065.112.065.65-.179 1.338z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>WhatsApp & Contact</h4>
+                                <p class="text-pink font-semibold">+91 9964183456</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Inquiry Form -->
+            <div class="contact-form-card">
+                <h3>Quick Inquiry Form</h3>
+                <p>Fill in details below and our technical coordinator will reach out to you within 2 hours.</p>
+                
+                <form id="inquiry-form" class="inquiry-form">
+                    <div class="form-group">
+                        <label for="form-name">Full Name *</label>
+                        <input type="text" id="form-name" placeholder="Enter your name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="form-company">Company / Organization</label>
+                        <input type="text" id="form-company" placeholder="Enter company name">
+                    </div>
+                    <div class="form-group-row">
+                        <div class="form-group">
+                            <label for="form-email">Email Address *</label>
+                            <input type="email" id="form-email" placeholder="example@domain.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="form-phone">Phone Number *</label>
+                            <input type="tel" id="form-phone" placeholder="10-digit mobile" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="form-service">Required Service *</label>
+                        <select id="form-service" required>
+                            <option value="" disabled selected>Select service type</option>
+                            <option value="temp-mapping">Temperature Mapping</option>
+                            <option value="airflow-pattern">Airflow Pattern Testing</option>
+                            <option value="particle-count">Particle Count & ACPH</option>
+                            <option value="filter-integrity">HEPA Filter Integrity Testing</option>
+                            <option value="balancing">Pressure & Water Balancing</option>
+                            <option value="installations">Critical Installations</option>
+                            <option value="rentals">Instrument Rental</option>
+                            <option value="others">Other Supply/Service</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="form-message">Requirement Details *</label>
+                        <textarea id="form-message" rows="4" placeholder="Briefly describe your specifications, cleanroom dimensions, or rental duration..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block" id="btn-submit-inquiry">Send Inquiry</button>
+                    <div id="form-success-msg" class="form-status-msg success-msg">Thank you! Your message has been sent successfully. We will get back to you shortly.</div>
+                    <div id="form-error-msg" class="form-status-msg error-msg">Oops! Something went wrong. Please try again.</div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <span class="logo-text">KCR</span>
+                    <span class="logo-highlight">VALIDATIONS</span>
+                </a>
+                <p class="footer-desc">
+                    Delivering precision-driven validation and calibration services for bio-pharma and critical facility environments across India since 2018.
+                </p>
+                <div class="footer-meta">
+                    <p>Proprietor: <strong>K Chiranjeevi Reddy</strong></p>
+                    <p>Experience: <strong>8+ Years of Service</strong></p>
+                </div>
+            </div>
+            
+            <div class="footer-links-col">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#services">Validation Services</a></li>
+                    <li><a href="#rentals">Rentals & Supply</a></li>
+                    <li><a href="#contact">Contact Support</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links-col">
+                <h4>Validation Services</h4>
+                <ul class="footer-links">
+                    <li><a href="#services">Temperature Mapping</a></li>
+                    <li><a href="#services">Airflow Pattern Testing</a></li>
+                    <li><a href="#services">Particle Counting (ACPH)</a></li>
+                    <li><a href="#services">HEPA Filter DOP Tests</a></li>
+                    <li><a href="#services">HVAC System Balancing</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links-col">
+                <h4>Contact Details</h4>
+                <p class="footer-contact-txt">
+                    <strong>Email:</strong><br>
+                    <a href="mailto:kcrvalidations@gmail.com" class="footer-link-highlight" id="footer-mail-click">kcrvalidations@gmail.com</a>
+                </p>
+                <p class="footer-contact-txt">
+                    <strong>WhatsApp & Contact:</strong><br>
+                    <a href="https://wa.me/919964183456" target="_blank" rel="noopener noreferrer" class="footer-link-highlight" id="footer-wa-click">+91 9964183456</a>
+                </p>
+                <p class="footer-contact-txt">
+                    <strong>Office Location:</strong><br>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Mega%27s+Ashraya%2C+WG6R%2B9PR%2C+Arehalli%2C+Kodipur%2C+Bengaluru%2C+Karnataka+560061" 
+                       target="_blank" 
+                       rel="noopener noreferrer" 
+                       class="footer-link-highlight" 
+                       id="footer-location-click">
+                        Mega’s Ashraya, WG6R+9PR, Arehalli, Kodipur, Bengaluru, Karnataka 560061
+                    </a>
+                </p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container footer-bottom-flex">
+                <p>&copy; 2026 KCR Validations. All rights reserved.</p>
+                <p>Compliance Standards: ISO 14644 | WHO-GMP | USFDA</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Email Options Modal -->
+    <div id="email-modal" class="email-modal" aria-hidden="true" role="dialog" aria-labelledby="email-modal-title">
+        <div class="email-modal-content">
+            <button class="email-modal-close" id="email-modal-close" aria-label="Close modal">&times;</button>
+            <h3 id="email-modal-title">Contact Us via Email</h3>
+            <p class="email-modal-desc">Select how you would like to send an email to <strong class="text-pink">kcrvalidations@gmail.com</strong>:</p>
+            <div class="email-options-grid">
+                <a href="#" id="email-opt-gmail" class="email-opt-btn btn-gmail" target="_blank" rel="noopener noreferrer">
+                    <span class="opt-icon">✉</span>
+                    <span class="opt-text">Send via Gmail (Webmail)</span>
+                </a>
+                <a href="#" id="email-opt-default" class="email-opt-btn btn-default-app">
+                    <span class="opt-icon">💻</span>
+                    <span class="opt-text">Open Default Email App</span>
+                </a>
+                <button id="email-opt-copy" class="email-opt-btn btn-copy">
+                    <span class="opt-icon">📋</span>
+                    <span class="opt-text" id="email-copy-text">Copy Email Address</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Options Modal -->
+    <div id="contact-modal" class="contact-modal" aria-hidden="true" role="dialog" aria-labelledby="contact-modal-title">
+        <div class="contact-modal-content">
+            <button class="contact-modal-close" id="contact-modal-close" aria-label="Close modal">&times;</button>
+            <h3 id="contact-modal-title">Contact K Chiranjeevi Reddy</h3>
+            <p class="contact-modal-desc">Select how you would like to reach out to <strong class="text-pink">+91 9964183456</strong>:</p>
+            <div class="contact-options-grid">
+                <a href="tel:+919964183456" id="contact-opt-call" class="contact-opt-btn btn-call">
+                    <span class="opt-icon">📞</span>
+                    <span class="opt-text">Call +91 9964183456</span>
+                </a>
+                <a href="https://wa.me/919964183456?text=Hi%20KCR%20Validations,%20I%20would%20like%20to%20discuss%20a%20project." 
+                   id="contact-opt-whatsapp" 
+                   class="contact-opt-btn btn-modal-whatsapp" 
+                   target="_blank" 
+                   rel="noopener noreferrer">
+                    <span class="opt-icon">💬</span>
+                    <span class="opt-text">Message on WhatsApp</span>
+                </a>
+                <button id="contact-opt-copy" class="contact-opt-btn btn-copy">
+                    <span class="opt-icon">📋</span>
+                    <span class="opt-text" id="contact-copy-text">Copy Phone Number</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Theme Toggle Floating Widget -->
+    <div class="theme-toggle-container" id="theme-toggle-container">
+        <button class="theme-toggle-btn" id="theme-toggle-btn" aria-label="Toggle Theme" aria-haspopup="true" aria-expanded="false">
+            <svg class="theme-icon-current" viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+        </button>
+        <div class="theme-popup-menu" id="theme-popup-menu" role="menu">
+            <button class="theme-menu-item" data-theme-value="light" role="menuitem">
+                <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="5"></circle>
+                    <line x1="12" y1="1" x2="12" y2="3"></line>
+                    <line x1="12" y1="21" x2="12" y2="23"></line>
+                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                    <line x1="1" y1="12" x2="3" y2="12"></line>
+                    <line x1="21" y1="12" x2="23" y2="12"></line>
+                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                </svg>
+                <span>Light Mode</span>
+            </button>
+            <button class="theme-menu-item" data-theme-value="dark" role="menuitem">
+                <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                </svg>
+                <span>Dark Mode</span>
+            </button>
+            <button class="theme-menu-item" data-theme-value="system" role="menuitem">
+                <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                    <line x1="8" y1="21" x2="16" y2="21"></line>
+                    <line x1="12" y1="17" x2="12" y2="21"></line>
+                </svg>
+                <span>System</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- External Script -->
+    <script src="script.js" defer></script>
+
+</body>
+</html>
